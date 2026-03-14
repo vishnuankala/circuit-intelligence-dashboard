@@ -1,0 +1,84 @@
+.upload-bar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.drop-zone {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 18px;
+  border: 1.5px dashed var(--border-active);
+  border-radius: var(--radius);
+  background: var(--cyan-dim);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: var(--transition);
+  font-size: 13px;
+}
+
+.drop-zone:hover, .drop-zone.drag-active {
+  background: rgba(0, 210, 255, 0.1);
+  border-color: var(--cyan);
+  color: var(--cyan);
+}
+
+.dz-label { font-weight: 600; font-size: 13px; }
+
+.dz-hint {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-muted);
+  margin-left: auto;
+}
+
+.file-pill {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 16px;
+  background: rgba(0, 210, 255, 0.06);
+  border: 1px solid var(--border-active);
+  border-radius: var(--radius);
+  color: var(--text-primary);
+  font-size: 13px;
+}
+
+.file-name {
+  font-weight: 600;
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 300px;
+}
+
+.file-size {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.replace-btn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 12px;
+  background: var(--bg-hover);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.replace-btn:hover {
+  background: var(--cyan-dim);
+  color: var(--cyan);
+  border-color: var(--border-active);
+}
